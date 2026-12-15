@@ -39,7 +39,7 @@ a{color:inherit; text-underline-offset:3px; text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:2px solid var(--text); outline-offset:3px; border-radius:6px}
 h1,h2,h3{font-family:var(--display); font-weight:600; margin:0; text-wrap:balance}
-h1{font-size:clamp(2.3rem, 5.4vw, 3.9rem); line-height:1.05; letter-spacing:-.025em}
+h1{font-size:clamp(2.2rem, 4.4vw, 3.5rem); line-height:1.05; letter-spacing:-.025em}
 h2{font-size:clamp(1.8rem, 3.6vw, 2.5rem); line-height:1.1; letter-spacing:-.02em}
 h3{font-size:1.35rem; line-height:1.2; font-weight:500}
 p{margin:0; text-wrap:pretty}
@@ -69,14 +69,11 @@ section{padding-block:var(--s9) 0}
 @media (min-width:821px){.nav .btn{margin-left:0}}
 
 /* hero */
-.hero{display:grid; grid-template-columns:1.25fr .75fr; gap:var(--s8); align-items:end; padding-block:var(--s8) var(--s7)}
+.hero{display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr); gap:var(--s8); align-items:end; padding-block:var(--s8) var(--s7)}
 .hero > *{min-width:0}
 .hero .lede{font-size:1.2rem; color:var(--text-muted); max-width:52ch; margin-top:var(--s5)}
 .hero .cta{display:flex; flex-wrap:wrap; align-items:center; gap:var(--s5); margin-top:var(--s6)}
-.tick{position:relative; white-space:nowrap}
-.tick svg{position:absolute; left:-2%; bottom:-.18em; width:104%; height:.42em; overflow:visible; pointer-events:none}
-.tick path{fill:none; stroke:var(--accent); stroke-width:3; stroke-linecap:round; stroke-linejoin:round}
-@media (max-width:600px){.tick{white-space:normal; text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:2px; text-underline-offset:6px} .tick svg{display:none}}
+.tick{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 20' preserveAspectRatio='none'%3E%3Cpath d='M4 12 C60 6, 120 15, 182 9 S 262 7, 280 10 L 289 17 L 297 2' fill='none' stroke='%232F5D46' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat left bottom / 100% .38em; padding-bottom:.16em; -webkit-box-decoration-break:clone; box-decoration-break:clone}
 @media (max-width:860px){.hero{grid-template-columns:1fr; gap:var(--s7); padding-top:var(--s7)}}
 .card{background:var(--surface); border-radius:var(--r3); padding:var(--s5)}
 .profile dl{margin:0; display:grid; gap:var(--s4)}
@@ -224,7 +221,7 @@ footer{display:flex; justify-content:space-between; flex-wrap:wrap; gap:var(--s3
 <main class="wrap" id="top">
   <div class="hero">
     <div>
-      <h1>Hi, I’m Ella. I turn messy data into <span class="tick">numbers teams can trust.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C60 6, 120 15, 182 9 S 262 7, 280 10 L 289 17 L 297 2"/></svg></span></h1>
+      <h1>Hi, I’m Ella. I turn messy data into <span class="tick">numbers teams can trust.</span></h1>
       <p class="lede">I’m a Data Analyst and analytics engineer in Nigeria with 3+ years of experience in marketplace, operations and financial analytics. I model the data, automate the reporting and build the dashboards teams run the business on.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#work">See my work</a>
